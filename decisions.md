@@ -10,3 +10,4 @@
 | 2026-11-26 | Samochód | Dawid wybiera zakres: OC + częściowe AC (Generali Minima ok. 780); jeszcze nie zamówione, wypowiedzenie AXA do 31.12.2026 | oszczędność ok. 1430/rok |
 | 2026-11-26 | Samochód | Ostateczny zakres: Generali Minima OC + częściowe AC (~780), bez szkód parkingowych i kolizji | potwierdzone przez Dawida |
 | 2026-11-26 | Samochód | Porównanie 8 ofert OC + częściowe AC z wyniku comparis Dawida (zapisane w `contracts/axa-motor-volvo.md`); wybór oferty w toku | Generali Minima nie jest najtańsza |
+| 2026-12-14 | Udemy Personal Plan | Dodane do listy (status: zostaje); odnowienie 2027-12-14 za 156 USD/rok, wypowiedzenie do 2027-12-13 | dane ze strony Subscriptions w Udemy |
