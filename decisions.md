@@ -12,3 +12,4 @@
 | 2026-11-26 | Samochód | Porównanie 8 ofert OC + częściowe AC z wyniku comparis Dawida (zapisane w `contracts/axa-motor-volvo.md`); wybór oferty w toku | Generali Minima nie jest najtańsza |
 | 2026-12-14 | Udemy Personal Plan | Dodane do listy (status: zostaje); odnowienie 2027-12-14 za 156 USD/rok, wypowiedzenie do 2027-12-13 | dane ze strony Subscriptions w Udemy |
 | 2026-12-14 | Udemy Personal Plan | Uzupełniony koszt z faktury CH2026-34074: 140.40 USD (117.60 CHF) za pierwszy rok, potem ok. 168.64 USD z VAT | faktura z Udemy |
+| 2026-12-17 | Samochód | Sprawdzenie szkód parkingowych w comparis: ma je tylko TCS M (2290 / 2817.20 z pełnym zestawem); korekta wcześniejszej notatki o Generali Optima | decyzja Dawida w toku, termin AXA 31.12.2026 |

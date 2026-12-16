@@ -160,7 +160,7 @@ Warianty: bez rzeczy przewożonych 1154.10; bez dodatków 1053.40; OC + Teilkask
 ## Szkody parkingowe przy OC + Teilkasko (comparis 2026-11-26)
 - Generali (Minima, Classic, Optima): Parkschaden niedostępny bez kolizji.
 - Jedyna oferta OC + Teilkasko + Parkschaden: TCS M, 1735.30.
-- Najtańsza droga do Parkschaden w Generali: Optima z kolizją ok. 1527.
+- ~~Najtańsza droga do Parkschaden w Generali: Optima z kolizją ok. 1527.~~ Nieaktualne: sprawdzenie 2026-12-17 pokazuje, że Generali nie ma szkód parkingowych w comparis (patrz niżej).
 
 ## OC + Teilkasko + rażące niedbalstwo (comparis 2026-11-26)
 | Oferta | CHF/rok | OC udział własny | Teilkasko udział własny | Ochrona bonusu | Warsztat | Uwagi |
@@ -201,3 +201,32 @@ Wnioski:
 - **Generali** tylko jeśli zależy na własnym warsztacie (free garage choice); pozostałe wymagają warsztatu wskazanego przez ubezpieczyciela (partner garage).
 - Zurich i Helvetia są droższe, a rabat obowiązuje tylko w 1. roku.
 - Ceny orientacyjne; wiążąca jest dopiero oferta ubezpieczyciela.
+
+## Szkody parkingowe: kto je oferuje (comparis 2026-12-17)
+
+Ustawienia: OC + pełne AC, franszyza częściowego AC 0, franszyza kolizji 1000, filtr „Damage while parked” (bez wymogu nielimitowanej sumy). Ceny w CHF/rok z opłatami.
+
+| Oferta | Tylko + szkody parkingowe | Pełny zestaw jak AXA* | Ma szkody parkingowe? |
+|---|---|---|---|
+| **AXA (obecna, 2027)** | – | **2210.50** | **tak** |
+| **TCS M** | **2290.00** | **2817.20** | **tak**, jedyna w comparis |
+| Generali Minima | 1060.90 | 1176.70 | nie |
+| Generali Classic | 1286.20 | 1524.50 | nie |
+| Smile budget | 1343.00 | 1744.70 | nie |
+| Generali Optima | 1356.30 | 1536.10 | nie (reszta zestawu AXA jest, w tym NNW 54.50) |
+| Helvetia economy | 1431.50 | 1431.50 | nie |
+| Zurich Small | 1633.60 | 1778.80 | nie |
+| Helvetia PLUS | 1638.40 | 2002.90 | nie |
+| TCS S | 1673.80 | 1721.80 | nie |
+| Zurich Medium | 1678.30 | 1871.70 | nie |
+| Smile clever | 1755.90 | 2284.50 | nie |
+| Smile premium | 1883.10 | 2411.00 | nie |
+| Zurich Large | 1911.80 | 2121.30 | nie |
+| TCS L | 2642.20 | 2690.20 | nie |
+
+\* ochrona bonusu, rażące niedbalstwo, szkody parkingowe, pomoc drogowa, rzeczy przewożone, NNW.
+Allianz, ELVIA i Simpego nie pojawiają się przy tym filtrze wcale.
+
+Wniosek: przez comparis szkody parkingowe ma tylko TCS M i jest droższa od AXA.
+Generali Optima ma wszystko z AXA oprócz szkód parkingowych za 1536.10 (ok. 675 taniej niż AXA).
+Niesprawdzone: czy szkody parkingowe da się dokupić bezpośrednio u ubezpieczyciela, poza comparis.
