@@ -230,3 +230,15 @@ Allianz, ELVIA i Simpego nie pojawiają się przy tym filtrze wcale.
 Wniosek: przez comparis szkody parkingowe ma tylko TCS M i jest droższa od AXA.
 Generali Optima ma wszystko z AXA oprócz szkód parkingowych za 1536.10 (ok. 675 taniej niż AXA).
 Niesprawdzone: czy szkody parkingowe da się dokupić bezpośrednio u ubezpieczyciela, poza comparis.
+
+## Generali: warunki AVB Fahrzeugversicherung 03.2026 (sprawdzone 2026-12-17)
+
+Źródło: https://www.generali.ch/content/dam/generali/pdf/produktdokumente/avb-ki/motorfahrzeuge/avb-fahrzeugversicherung-de.pdf (odczyt przez narzędzie, nie całość ręcznie).
+
+- **Kolizja (Art. 34 lit. a):** szkody przez „plötzliche, gewaltsame, unfreiwillige, äussere Einwirkung”. Brak wyłączenia szkód parkingowych ani nieznanego sprawcy, więc obtarcie zaparkowanego auta przez nieznane auto podpada pod kolizję (interpretacja). Franszyza kolizji, a szkoda podnosi stopień bonusu.
+- **Szkody parkingowe (Art. 35 Ziff. 3):** osobny dodatek, tylko jeśli uzgodniony; szkody na zaparkowanym aucie przez nieznanych sprawców; maks. 2 szkody w roku kalendarzowym, suma na szkodę w polisie. W comparis niedostępny, trzeba pytać Generali.
+- **Wandalizm (Art. 34 lit. i, częściowe AC):** zamknięta lista: urwana antena, lusterka, wycieraczki, ozdoby, rozcięty dach kabrioletu, przebite opony, pomalowanie i spryskanie farbą, wlanie substancji do baku. **Zarysowania (np. kluczem) nie ma na liście.** Kolizja wyłączona z tego punktu.
+- **Franszyza (Art. 7):** wg polisy na każdą szkodę; dodatkowa dla kierowcy < 25 lat, który nie jest głównym kierowcą; 0 w AC, jeśli OC sprawcy zapłaciło 100%.
+- **Bonus (Art. 8):** −1 stopień za rok bez szkody, +4 za szkodę z OC lub kolizji. **Ochrona bonusu (Art. 31, 45):** pierwsza szkoda w roku kalendarzowym nie podnosi stopnia.
+- **Rażące niedbalstwo (Art. 17, 19, 30):** bez dodatku świadczenia zmniejszone proporcjonalnie; z dodatkiem bez cięć, ale nie przy alkoholu, narkotykach, lekach, rażącym przekroczeniu prędkości ani przestępstwie umyślnym.
+- **Reparaturservice (Art. 36 Ziff. 1):** jeśli w umowie: kolizja, parking, szyby; odbiór i dostawa auta, auto zastępcze, dożywotnia gwarancja; **własny warsztat = +200 franszyzy** (wyjątki: auto niejezdne, szkoda całkowita). Comparis pokazuje Minima jako „Free Garagechoice”, czyli raczej bez tej usługi.
