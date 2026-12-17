@@ -242,3 +242,28 @@ Niesprawdzone: czy szkody parkingowe da się dokupić bezpośrednio u ubezpieczy
 - **Bonus (Art. 8):** −1 stopień za rok bez szkody, +4 za szkodę z OC lub kolizji. **Ochrona bonusu (Art. 31, 45):** pierwsza szkoda w roku kalendarzowym nie podnosi stopnia.
 - **Rażące niedbalstwo (Art. 17, 19, 30):** bez dodatku świadczenia zmniejszone proporcjonalnie; z dodatkiem bez cięć, ale nie przy alkoholu, narkotykach, lekach, rażącym przekroczeniu prędkości ani przestępstwie umyślnym.
 - **Reparaturservice (Art. 36 Ziff. 1):** jeśli w umowie: kolizja, parking, szyby; odbiór i dostawa auta, auto zastępcze, dożywotnia gwarancja; **własny warsztat = +200 franszyzy** (wyjątki: auto niejezdne, szkoda całkowita). Comparis pokazuje Minima jako „Free Garagechoice”, czyli raczej bez tej usługi.
+
+## Pełne porównanie: AXA vs Generali (stan 2026-12-17)
+
+Ceny Generali z comparis (Minima pełna i Optima z 2026-12-17, Minima OC + częściowe AC z 2026-11-26); warunki z AVB Generali 03.2026 i polisy AXA.
+
+| | AXA 2027 (obecna) | Generali Optima | Generali Minima (z kolizją) | Generali Minima (OC + częściowe AC) |
+|---|---|---|---|---|
+| Cena/rok | 2210.50 | 1536.10 | 1176.70 (1060.90 bez dodatków) | 781.20 |
+| Różnica do AXA | – | −674 | −1034 | −1429 |
+| OC: franszyza | 0 | 0 | 1000 | 1000 |
+| Częściowe AC: franszyza | 0 | 0 | 300 | 300 |
+| Kolizja: franszyza | 1000 | 1000 | 1000 | brak kolizji |
+| Ochrona bonusu | tak | tak | tak | nie |
+| Rażące niedbalstwo | tak | tak | nie | nie |
+| Szkody parkingowe (dodatek) | tak | nie w comparis (dodatek istnieje w AVB) | nie w comparis (jw.) | nie |
+| Obtarcie na parkingu, nieznany sprawca | 0 | 1000 (kolizja) | 1000 (kolizja) | brak pokrycia (ew. NGF, franszyza 1000) |
+| Zarysowanie kluczem | 0 (wg AXA zwykle częściowe AC) | 1000 (kolizja) | 1000 (kolizja) | brak pokrycia |
+| Lusterko, opony, farba (wandalizm z listy) | 0 | 0 | 300 | 300 |
+| Kradzież, żywioły, szyby, kuna, zwierzęta | 0 | 0 | 300 | 300 |
+| Rzeczy przewożone | tak, do 2000 | tak | tak | nie |
+| NNW pasażerów | tak | tak (54.50) | nie | nie |
+| Pomoc drogowa | Mobility Plus (Europa), auto zastępcze do 1000 | tak | nie (ACS Classic ok. 98) | nie (ACS Classic ok. 98) |
+| Szkoda całkowita | Zeitwertzusatz Plus (wyżej niż wartość rynkowa) | wartość rynkowa (Zeitwert) | wartość rynkowa | wartość rynkowa |
+| Warsztat | wskazany przez AXA | dowolny | dowolny | dowolny |
+| Zasięg | Europa i kraje śródziemnomorskie | CH, UE/EOG, Andora | jw. | jw. |
