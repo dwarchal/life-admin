@@ -14,3 +14,4 @@
 | 2026-12-14 | Udemy Personal Plan | Uzupełniony koszt z faktury CH2026-34074: 140.40 USD (117.60 CHF) za pierwszy rok, potem ok. 168.64 USD z VAT | faktura z Udemy |
 | 2026-12-17 | Samochód | Sprawdzenie szkód parkingowych w comparis: ma je tylko TCS M (2290 / 2817.20 z pełnym zestawem); korekta wcześniejszej notatki o Generali Optima | decyzja Dawida w toku, termin AXA 31.12.2026 |
 | 2026-12-17 | Samochód | Przeczytane AVB Generali 03.2026: szkody parkingowe w kolizji (franszyza 1000), osobny dodatek Parkschaden istnieje; zarysowanie kluczem nie jest w częściowym AC | korekta wcześniejszej informacji o wandalizmie |
+| 2026-12-17 | Samochód | E-mail do Generali (info.ch@generali.ch) z prośbą o 2 wyceny od 1.01.2027: Minima z kolizją + Parkschaden oraz Optima + Parkschaden; odpowiedź po angielsku lub włosku, jak najszybciej | termin wypowiedzenia AXA 31.12.2026 |
