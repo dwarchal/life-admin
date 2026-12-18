@@ -267,3 +267,21 @@ Ceny Generali z comparis (Minima pełna i Optima z 2026-12-17, Minima OC + czę�
 | Szkoda całkowita | Zeitwertzusatz Plus (wyżej niż wartość rynkowa) | wartość rynkowa (Zeitwert) | wartość rynkowa | wartość rynkowa |
 | Warsztat | wskazany przez AXA | dowolny | dowolny | dowolny |
 | Zasięg | Europa i kraje śródziemnomorskie | CH, UE/EOG, Andora | jw. | jw. |
+
+## Kalkulator generali.ch (2026-12-18, ceny z rabatem online 10%, z opłatami)
+
+Dane: XC60 T5 Inscription Geartronic (cena katalogowa w Generali 64 950), wyposażenie 6400, ponad 15 000 km/rok, garaż przy domu, użytek prywatny i dojazdy, start 01.01.2027, poprzednio AXA, bez szkód.
+
+| Wariant | CHF/rok |
+|---|---|
+| Minima: samo OC (franszyza 1000) | 579.00 |
+| Minima: OC + częściowe AC (franszyza 300) | 748.50 |
+| Minima: OC + częściowe AC (300) + kolizja (1000) | 1039.70 |
+| Minima: jw. + pomoc drogowa strefa 3 (karta zielona) | 1119.30 |
+| Classic (domyślny) | 1079.00 |
+| Optima (domyślna): OC 0, częściowe AC 0, kolizja 1000, rażące niedbalstwo, ochrona bonusu, mienie osób trzecich 5000, rzeczy przewożone 2000, klucze 2000, NNW | 1602.10 |
+| Optima jw. + pomoc drogowa strefa 3 | 1681.70 |
+
+- **Szkody parkingowe:** w kalkulatorze ukryte dla tego auta (pole jest w kodzie strony, ale niewidoczne), więc online niedostępne; trzeba pytać agenta.
+- Minima w kalkulatorze nie ma opcji ochrony bonusu; najniższa franszyza częściowego AC to 200.
+- Generali repair service (partnerski warsztat) jest zaznaczony domyślnie i nie da się go odznaczyć (rabat w cenie).
