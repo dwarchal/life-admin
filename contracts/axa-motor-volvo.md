@@ -315,3 +315,23 @@ Błędy w danych wniosku (do poprawy przed podpisaniem):
 - garaż: „Nein” (jest garaż),
 - pytanie 5 „ma już ubezpieczenie w Generali”: „Ja” (powinno być „Nein”),
 - poprzednia polisa AXA: wpisane TI121601 (to tablice; nr polisy AXA 22.085.697).
+
+### Poprawiona oferta Generali 52540868 (2026-12-21 15:42)
+
+Poprawione: model Inscription (cena katalogowa wg Generali 64 950), ponad 15 000 km/rok, garaż przy domu, pytanie 5 = Nie, nr polisy AXA 22.085.697. Nadal: wyposażenie dodatkowe 11 042 (AXA: 6 400).
+Agent zmienił franszyzy: kolizja 1000, częściowe AC 300 (OC nadal 0).
+
+| Część | CHF |
+|---|---|
+| OC, franszyza 0 | 707.60 |
+| Ochrona bonusu OC | 70.70 |
+| Kolizja, franszyza 1000 | 318.70 |
+| Ochrona bonusu kolizji | 47.80 |
+| Częściowe AC, franszyza 300 | 182.00 |
+| Rzeczy przewożone do 2000 | 13.60 |
+| Rażące niedbalstwo | 59.00 |
+| Pomoc drogowa strefa 3 | 80.40 |
+| Netto / opłaty | 1479.80 / 84.00 |
+| **Razem/rok** | **1563.80** |
+
+Agent w e-mailu: przy zawarciu umowy dodatkowy rabat CHF 100 (czyli ok. 1463.80 w 1. roku). Osobnej oferty Minima nie przysłał.
