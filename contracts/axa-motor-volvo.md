@@ -285,3 +285,33 @@ Dane: XC60 T5 Inscription Geartronic (cena katalogowa w Generali 64 950), wyposa
 - **Szkody parkingowe:** w kalkulatorze ukryte dla tego auta (pole jest w kodzie strony, ale niewidoczne), więc online niedostępne; trzeba pytać agenta.
 - Minima w kalkulatorze nie ma opcji ochrony bonusu; najniższa franszyza częściowego AC to 200.
 - Generali repair service (partnerski warsztat) jest zaznaczony domyślnie i nie da się go odznaczyć (rabat w cenie).
+
+## Oferta Generali nr 52540868 (Luca Roscini, agencja Bellinzona, 2026-12-21)
+
+Ważna do 21.03.2027, niewiążąca. Start 01.01.2027, umowa do 31.12.2031, ale z prawem wypowiedzenia co roku (3 miesiące przed końcem roku ubezpieczeniowego). Rabat powitalny tylko w 1. roku (kwota niepodana).
+
+| Część | CHF |
+|---|---|
+| OC (stopień G11 / 35%), suma 100 mln, franszyza 0 | 663.70 |
+| Ochrona bonusu OC | 66.40 |
+| Kolizja (stopień S11 / 35%), wartość rynkowa (Zeitwert), franszyza 500 | 360.70 |
+| Ochrona bonusu kolizji | 54.10 |
+| Częściowe AC, franszyza 0 | 274.20 |
+| Rzeczy przewożone do 2000 | 14.30 |
+| Rażące niedbalstwo (Regressverzicht) | 59.00 |
+| Pomoc drogowa 24h, strefa 3 (Europa Plus) | 80.40 |
+| Reparaturservice Generali (rabat już odjęty; własny warsztat = +200 franszyzy; auto zastępcze przy partnerskim warsztacie) | w cenie |
+| Netto | 1572.80 |
+| Opłaty | 88.30 |
+| **Razem/rok** | **1661.10** |
+
+- **Szkody parkingowe:** niedostępne; Generali oferuje je tylko dla aut nie starszych niż 7 lat.
+- Brak NNW pasażerów i brak Zeitwertzusatz (szkoda całkowita = wartość rynkowa).
+- Oferta Minima nie została przysłana.
+
+Błędy w danych wniosku (do poprawy przed podpisaniem):
+- model: R-Design (jest Inscription), cena katalogowa 62 850 (AXA: 63 900), wyposażenie 10 685 (AXA: 6 400),
+- przebieg: 5001–10 000 km/rok (realnie ok. 21 000),
+- garaż: „Nein” (jest garaż),
+- pytanie 5 „ma już ubezpieczenie w Generali”: „Ja” (powinno być „Nein”),
+- poprzednia polisa AXA: wpisane TI121601 (to tablice; nr polisy AXA 22.085.697).
