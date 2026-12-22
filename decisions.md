@@ -28,3 +28,4 @@
 | 2026-12-22 | Samochód | **Zawarta online Generali Minima** od 2027-01-01 (oferta D313350305): OC 1000, kolizja 1000, częściowe AC 300, pomoc drogowa strefa 3; CHF 1119.30/rok | najtańsza opcja z pełnym AC; wybór Dawida. Następny krok: wypowiedzenie AXA do 31.12.2026 |
 | 2026-12-22 | AXA samochód | **Wypowiedzenie na 2026-12-31** formularzem AXA (11:11, ID ef67c020-3ee9-4ae1-8b1c-346fba306fc8, wysłał Dawid); PDF potwierdzenia na Google Drive (folder life-admin) | specjalne prawo po podwyżce składki; nowa polisa Generali od 2027-01-01 |
 | 2026-12-22 | Samochód | Dawid poinformował doradcę Generali (Luca Roscini), że zawarł Minima online; oferta 52540868 nieaktualna | sprawa zamknięta po stronie agencji |
+| 2026-12-22 | Substack How to AI | Uzupełnione dane z ruben.substack.com/account: USD 200/rok, odnowienie 2027-11-16, Visa …1954; przypomnienia w kalendarzu | dane z konta, na prośbę Dawida |
