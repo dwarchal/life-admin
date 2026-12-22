@@ -335,3 +335,22 @@ Agent zmienił franszyzy: kolizja 1000, częściowe AC 300 (OC nadal 0).
 | **Razem/rok** | **1563.80** |
 
 Agent w e-mailu: przy zawarciu umowy dodatkowy rabat CHF 100 (czyli ok. 1463.80 w 1. roku). Osobnej oferty Minima nie przysłał.
+
+### Oferta Generali 52540868 / MPC1 (2026-12-22 09:50, plik „Modifica franchigia1 ribasso 100.-”)
+
+Wyposażenie poprawione na 6 400. Franszyza OC podniesiona do 1000. Rabat 100 najpewniej już wliczony (nazwa pliku; wszystkie pozycje ok. 7–10% niżej niż w wersji z 21.12).
+
+| Część | CHF |
+|---|---|
+| OC, franszyza **1000** | 564.20 |
+| Ochrona bonusu OC | 56.40 |
+| Kolizja, franszyza 1000 | 288.70 |
+| Ochrona bonusu kolizji | 43.30 |
+| Częściowe AC, franszyza 300 | 167.40 |
+| Rzeczy przewożone do 2000 | 12.60 |
+| Rażące niedbalstwo | 55.00 |
+| Pomoc drogowa strefa 3 | 74.50 |
+| Netto / opłaty | 1262.10 / 72.00 |
+| **Razem/rok** | **1334.10** |
+
+Osobnej oferty Minima nadal brak; ta wersja ma franszyzy jak Minima, ale z dodatkami (ochrona bonusu, rażące niedbalstwo, rzeczy przewożone, pomoc drogowa).
