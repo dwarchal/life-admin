@@ -1,6 +1,6 @@
 # AXA: ubezpieczenie samochodu OPTIMA (Motor vehicle insurance), Volvo XC60 T5 Inscription, TI 121601
 
-**Status: WYPOWIEDZIANE na 2026-12-31** (formularz AXA, 2026-12-22 11:11:23, ID ef67c020-3ee9-4ae1-8b1c-346fba306fc8; powód: podwyżka składki, AVB A10.2). Czekamy na pisemne potwierdzenie od AXA na dawid.warchal@gmail.com. Zastąpione przez Generali Minima od 2027-01-01 (patrz `generali-motor-volvo.md`).
+**Status: WYPOWIEDZIANE na 2026-12-31** (formularz AXA, 2026-12-22 11:11:23, ID ef67c020-3ee9-4ae1-8b1c-346fba306fc8; powód: podwyżka składki, AVB A10.2). AXA potwierdziła automatycznie przyjęcie formularza (e-mail 2026-12-22 11:12, noreply.eforms@axa.ch: „We will contact you in the next few days”); czekamy na właściwe potwierdzenie wypowiedzenia. Zastąpione przez Generali Minima od 2027-01-01 (patrz `generali-motor-volvo.md`).
 Potwierdzenie formularza (PDF): https://drive.google.com/file/d/1Z3rnN5FKNI7eS_6KFH2z0tyIL1oZIGjc/view
 Nie płacić faktury AXA na 2027 (termin 01.01). Jeśli do ok. 2026-12-29 nie przyjdzie potwierdzenie: wysłać dodatkowo list polecony (wzór od Generali w potwierdzeniu zakupu) do AXA, General-Guisan-Strasse 40, PO Box 357, 8401 Winterthur.
 
