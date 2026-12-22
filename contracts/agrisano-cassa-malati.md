@@ -8,6 +8,8 @@
 | Nr ubezpieczonego (Dawid) | na odwrocie karty („N° di membro”) |
 | Portal „La mia Agrisano” | zarejestrowany 2026-11-26 (e-mail potwierdzony); Portal-ID przyjdzie listem w ciągu kilku dni |
 | Kontakt | agrisano@agriticino.ch (U. Meier, Cresciano), szybko odpowiada |
+| Polisa 2027 (Dawid) | z 2026-10-08, ważna od 2027-01-01: AGRI-smart (App), franczyza CHF 2500, bez wypadków. Składka 505.80 − 25.30 (bez wypadków) − 4.75 (zwrot opłaty środowiskowej) = **CHF 475.75/mies.** (5709/rok). Skan: https://drive.google.com/file/d/1qCqh_lnNjxSmrQLuY4sBa-Rrq0K1EoOE/view |
+| Portal | portal.agrisano.ch, konto 995954 (Portal-ID P650533): widać tylko polisę Dawida; rachunki (conteggi dei premi) co miesiąc |
 | Do sprawdzenia | składki 2027, franczyzy, czy wypadki są zawieszone (sistiert) |
 
 ## Zasady (AVB Agrisano, Reglement AGRI-smart 01.2024)
