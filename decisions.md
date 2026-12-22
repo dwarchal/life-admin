@@ -40,3 +40,4 @@
 | 2026-12-22 | PureGym (siłownia) | Wypowiedziane online; członkostwo kończy się 2027-01-25 (na koncie „Termination date 25 Jan 2027”). Pozycja przeniesiona do cancelled.md, przypomnienia ze stycznia usunięte | decyzja Dawida |
 | 2026-12-22 | PureGym (siłownia) | Potwierdzenie wypowiedzenia e-mailem (koniec członkostwa 2027-01-25), zapis na Google Drive | dowód wypowiedzenia (AGB 6.1) |
 | 2026-12-22 | Generali auto | Generali wysłało attestato do Sezione della circolazione; nr 52542487. Do zrobienia: przerejestrowanie licencji 2027-01-01–15 (zadanie w Todoist) | e-mail Generali 2026-12-22 |
+| 2026-12-22 | AXA auto 22.085.697 | Wypełniony list polecony z wypowiedzeniem (wzór Generali) jako dodatkowe zabezpieczenie formularza online; wysłać od razu, żeby dotarł przed 31.12.2026 | decyzja Dawida; dowód doręczenia |
