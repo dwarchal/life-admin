@@ -6,7 +6,7 @@ Status: `zostaje` / `do przeglądu` / `anulować`. Daty w formacie RRRR-MM-DD.
 | Nazwa | Kategoria | Koszt | Waluta | Cykl | Koszt/rok CHF | Następne odnowienie | Najwcześniejszy dzień wypowiedzenia | Termin wypowiedzenia | Przypomnienia | Płatność | E-mail konta | Jak anulować | Status | Notatki |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Substack: How to AI (Ruben Hassid, ruben.substack.com) | media | 200 (cena regularna 400) | USD | rocznie | ≈ 168 (kurs jak przy Udemy) | 2027-11-16 | | 2027-11-15 | | Visa …1954 | dawid.warchal@gmail.com | ruben.substack.com/account → Account actions → „To cancel your paid subscription, click here” | do przeglądu | Wykupiona 2026-11-16 (USD 200, „Subscription creation”, opłacone). Odnowienie automatyczne 2027-11-16. Inne płatne Substacki? Do sprawdzenia. |
-| Surfshark | VPN | | | | | | | | | | | | do przeglądu | |
+| Surfshark Starter (VPN) | VPN | 58.08 za okres 2026-03-22 – 2028-06-22 (ok. 27 mies.); odnowienie: 84.33 | CHF | wieloletnio, potem auto-odnowienie | ≈ 26 (obecny okres); po odnowieniu 84.33 za kolejny okres | 2028-06-22 | | 2028-06-21 (najpóźniej 24 h przed odnowieniem) | | Twint | dawid.warchal@gmail.com | my.surfshark.com → Subscription → Payments → „Cancel Renewal” (dostęp zostaje do końca opłaconego okresu) | do przeglądu | Zakup 2026-03-22, CHF 58.08 przez Twint (druga próba płatności tego dnia anulowana). Długość okresu po odnowieniu nie jest podana na koncie. Zwroty tylko 30 dni od pierwszego zakupu; za odnowienia brak zwrotów. |
 | Sunrise | telekom | | | | | | | | | | | | do przeglądu | komórka / internet / TV? |
 | Siłownia | sport | | | | | | | | | | | | do przeglądu | nazwa klubu? |
 | Człowieku rusz się | ? | | | | | | | | | | | | do przeglądu | co to jest? |
