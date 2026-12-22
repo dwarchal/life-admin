@@ -44,3 +44,4 @@
 | 2026-12-22 | AXA auto 22.085.697 | List z wypowiedzeniem wysłany poleconym 13:43 (nr 98.00.650001.04168115); list i pokwitowanie na Google Drive | dowód doręczenia przed 31.12.2026 |
 | 2026-12-22 | Agrisano (KVG) | Dopisane do subskrypcji (opłata miesięczna, cała rodzina); termin decyzji 2027-11-30 po zawiadomieniu o składce 2028; przypomnienia w kalendarzu. Kwota miesięczna do potwierdzenia | prośba Dawida |
 | 2026-12-22 | Agrisano (KVG) | Składka Dawida 2027: CHF 475.75/mies. (franczyza 2500, bez wypadków); polisa na Google Drive. Polisy Barbary i dzieci do uzupełnienia | polisa z portalu Agrisano |
+| 2026-12-22 | Agrisano (KVG) | Składki 2027 dla 4 osób z rachunku za 01.2027: razem CHF 1178.10/mies. (14137.20/rok), eBill; rachunek na Google Drive | rachunek z portalu Agrisano |

@@ -9,6 +9,7 @@
 | Portal „La mia Agrisano” | zarejestrowany 2026-11-26 (e-mail potwierdzony); Portal-ID przyjdzie listem w ciągu kilku dni |
 | Kontakt | agrisano@agriticino.ch (U. Meier, Cresciano), szybko odpowiada |
 | Polisa 2027 (Dawid) | z 2026-10-08, ważna od 2027-01-01: AGRI-smart (App), franczyza CHF 2500, bez wypadków. Składka 505.80 − 25.30 (bez wypadków) − 4.75 (zwrot opłaty środowiskowej) = **CHF 475.75/mies.** (5709/rok). Skan: https://drive.google.com/file/d/1qCqh_lnNjxSmrQLuY4sBa-Rrq0K1EoOE/view |
+| Składki 2027 (rachunek F-2700119612 z 2026-12-05, za 01.2027) | Dawid (995954): AGRI-smart, franczyza 2500, bez wypadków, 475.75. Barbara (995955): franczyza 2500, z wypadkami, 501.05. Lena (995956) i Igor (995957): franczyza 600, z wypadkami, po 100.65. **Razem CHF 1178.10/mies.** (14137.20/rok). eBill, termin 30 dni. Skan: https://drive.google.com/file/d/1RCIze7O9LXutMB58gg883IrWLH9pLGUN/view |
 | Portal | portal.agrisano.ch, konto 995954 (Portal-ID P650533): widać tylko polisę Dawida; rachunki (conteggi dei premi) co miesiąc |
 | Do sprawdzenia | składki 2027, franczyzy, czy wypadki są zawieszone (sistiert) |
 
