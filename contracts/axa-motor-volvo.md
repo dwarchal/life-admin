@@ -2,7 +2,7 @@
 
 **Status: WYPOWIEDZIANE na 2026-12-31** (formularz AXA, 2026-12-22 11:11:23, ID ef67c020-3ee9-4ae1-8b1c-346fba306fc8; powód: podwyżka składki, AVB A10.2). AXA potwierdziła automatycznie przyjęcie formularza (e-mail 2026-12-22 11:12, noreply.eforms@axa.ch: „We will contact you in the next few days”); czekamy na właściwe potwierdzenie wypowiedzenia. Zastąpione przez Generali Minima od 2027-01-01 (patrz `generali-motor-volvo.md`).
 Potwierdzenie formularza (PDF): https://drive.google.com/file/d/1Z3rnN5FKNI7eS_6KFH2z0tyIL1oZIGjc/view
-Nie płacić faktury AXA na 2027 (termin 01.01). List polecony (wzór Generali, str. 6 „Online-conclusion”) przygotowany 2026-12-22: polisa 22.085.697, wypowiedzenie na 31.12.2026, powód: podwyżka składki, z odwołaniem do formularza online. Do wysłania listem poleconym (Einschreiben/Raccomandata) jak najszybciej, musi dotrzeć przed 31.12.2026: AXA Winterthur, General-Guisan-Strasse 40 / Postfach 357, 8401 Winterthur. Zachować pokwitowanie nadania.
+Nie płacić faktury AXA na 2027 (termin 01.01). List polecony (wzór Generali, str. 6 „Online-conclusion”) przygotowany 2026-12-22: polisa 22.085.697, wypowiedzenie na 31.12.2026, powód: podwyżka składki, z odwołaniem do formularza online. **Wysłany listem poleconym (Raccomandata) 2026-12-22 13:43**, Posta Bellinzona 1, nr przesyłki **98.00.650001.04168115**, CHF 6.80 (Twint), do AXA Winterthur, Postfach 357, 8401 Winterthur. List: https://drive.google.com/file/d/11W7kO1BbjCP7nT6spxEEhly5U33YrhfL/view . Pokwitowanie: https://drive.google.com/file/d/1XmX9FNztfRCEd5yPi4f6M7nIYFvUjaoZ/view . Śledzenie: PostApp / posta.ch.
 
 Źródła: polisy z 2018-12-14 i 2022-02-26, warunki ogólne GIC/AVB STRADA 10.2021, faktury 2024 do 2026, list z 2026-11-11.
 

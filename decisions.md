@@ -41,3 +41,4 @@
 | 2026-12-22 | PureGym (siłownia) | Potwierdzenie wypowiedzenia e-mailem (koniec członkostwa 2027-01-25), zapis na Google Drive | dowód wypowiedzenia (AGB 6.1) |
 | 2026-12-22 | Generali auto | Generali wysłało attestato do Sezione della circolazione; nr 52542487. Do zrobienia: przerejestrowanie licencji 2027-01-01–15 (zadanie w Todoist) | e-mail Generali 2026-12-22 |
 | 2026-12-22 | AXA auto 22.085.697 | Wypełniony list polecony z wypowiedzeniem (wzór Generali) jako dodatkowe zabezpieczenie formularza online; wysłać od razu, żeby dotarł przed 31.12.2026 | decyzja Dawida; dowód doręczenia |
+| 2026-12-22 | AXA auto 22.085.697 | List z wypowiedzeniem wysłany poleconym 13:43 (nr 98.00.650001.04168115); list i pokwitowanie na Google Drive | dowód doręczenia przed 31.12.2026 |
