@@ -38,3 +38,4 @@
 | 2026-12-22 | Człowieku Rusz Się | Uzupełnione dane z app.czlowiekuruszsie.pl: „Rok Wojownika”, 485.10 PLN/rok, odnowienie 2027-09-25, anulować najpóźniej 2027-09-24; przypomnienia w kalendarzu | dane z konta i regulaminu aplikacji, na prośbę Dawida |
 | 2026-12-22 | PureGym (siłownia) | Uzupełnione dane z puregym.swiss: Core 12 Month od 2026-01-26, CHF 418, auto-odnowienie na 12 mies.; wypowiedzenie tylko online, najpóźniej 2027-01-15. Przypomnienia 2027-01-01, 01-08, 01-14 (T−1 mies. minęło) | dane z konta i AGB, na prośbę Dawida |
 | 2026-12-22 | PureGym (siłownia) | Wypowiedziane online; członkostwo kończy się 2027-01-25 (na koncie „Termination date 25 Jan 2027”). Pozycja przeniesiona do cancelled.md, przypomnienia ze stycznia usunięte | decyzja Dawida |
+| 2026-12-22 | PureGym (siłownia) | Potwierdzenie wypowiedzenia e-mailem (koniec członkostwa 2027-01-25), zapis na Google Drive | dowód wypowiedzenia (AGB 6.1) |
