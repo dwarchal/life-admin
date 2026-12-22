@@ -47,3 +47,4 @@
 | 2026-12-22 | Agrisano (KVG) | Składki 2027 dla 4 osób z rachunku za 01.2027: razem CHF 1178.10/mies. (14137.20/rok), eBill; rachunek na Google Drive | rachunek z portalu Agrisano |
 | 2026-12-22 | Agrisano (KVG) | Do rozważenia jesienią 2027: porównanie składek 2028, franczyz i modeli; termin decyzji 2027-11-30. Dodatkowe przypomnienie 2027-10-01 (nowe składki) | prośba Dawida |
 | 2026-12-22 | E-winieta (vintrica.com) | Uzupełnione dane: zamówienie 66315686, ważna do 2027-01-31, auto-odnowienie 2027-02-01 przez Twint; termin wyłączenia odnowienia 2027-01-31; przypomnienia w kalendarzu | dane z konta vintrica, na prośbę Dawida |
+| 2026-12-22 | SBB | Uzupełnione dane z SwissPass: Half Fare Dawida CHF 170/rok, auto-odnowienie 2027-07-21, wypowiedzenie do 2027-06-20; Junior Travelcard Lena i Igor po CHF 30, ważne do 2027-10-13, bez auto-odnowienia. Przypomnienia w kalendarzu | dane z konta SBB/SwissPass, na prośbę Dawida |
