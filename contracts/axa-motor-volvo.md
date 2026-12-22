@@ -354,3 +354,18 @@ Wyposażenie poprawione na 6 400. Franszyza OC podniesiona do 1000. Rabat 100 na
 | **Razem/rok** | **1334.10** |
 
 Osobnej oferty Minima nadal brak; ta wersja ma franszyzy jak Minima, ale z dodatkami (ochrona bonusu, rażące niedbalstwo, rzeczy przewożone, pomoc drogowa).
+
+### Oferta Generali Minima-podobna 52540868 / MPC1 (2026-12-22 10:40, plik „esclusioni.pdf”)
+
+Bez ochrony bonusu, rażącego niedbalstwa i rzeczy przewożonych. Dane wniosku poprawne (Inscription, wyposażenie 6 400, ponad 15 000 km, garaż, nie jest klientem Generali).
+
+| Część | CHF |
+|---|---|
+| OC, franszyza 1000 | 557.30 |
+| Kolizja, franszyza 1000 | 285.20 |
+| Częściowe AC, franszyza 300 | 165.40 |
+| Pomoc drogowa strefa 3 | 73.60 |
+| Netto / opłaty | 1081.50 / 62.60 |
+| **Razem/rok** | **1144.10** |
+
+Dla porównania: Minima z kalkulatora online 1119.30; wersja z dodatkami (22.12 09:50) 1334.10. Pytanie o rabat 100 (tylko 1. rok?) bez odpowiedzi.
