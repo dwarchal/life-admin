@@ -24,6 +24,9 @@ Język: polski. Terminy techniczne po angielsku, z polskim tłumaczeniem obok.
 - Własny zestaw w kolumnie „Przypomnienia” ma pierwszeństwo przed domyślnym.
 - Tytuł wydarzenia: `[life-admin] <nazwa>: wypowiedzenie do <T>`. W opisie: koszt, link do anulowania, link do repo.
 - Po przedłużeniu lub zmianie terminu: usuń stare wydarzenia, utwórz nowe.
+- Umowy na czas nieokreślony (wypowiedzenie „w każdej chwili”): zamiast zestawu T−… jedno wydarzenie całodniowe powtarzane co roku 1 grudnia,
+  tytuł `[life-admin] <nazwa>: roczny przegląd`. W kolumnie „Przypomnienia”: „co roku 1.12”.
+- W opisie przypomnień: przed wypowiedzeniem zgłosić chęć rezygnacji i zapytać o lepszą ofertę (oferta retencyjna, czyli retention offer).
 
 ## Comiesięczny przegląd (1. dzień miesiąca)
 - Lista pozycji z terminami w ciągu 60 dni, pozycje ze statusem `do przeglądu`
