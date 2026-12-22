@@ -45,3 +45,4 @@
 | 2026-12-22 | Agrisano (KVG) | Dopisane do subskrypcji (opłata miesięczna, cała rodzina); termin decyzji 2027-11-30 po zawiadomieniu o składce 2028; przypomnienia w kalendarzu. Kwota miesięczna do potwierdzenia | prośba Dawida |
 | 2026-12-22 | Agrisano (KVG) | Składka Dawida 2027: CHF 475.75/mies. (franczyza 2500, bez wypadków); polisa na Google Drive. Polisy Barbary i dzieci do uzupełnienia | polisa z portalu Agrisano |
 | 2026-12-22 | Agrisano (KVG) | Składki 2027 dla 4 osób z rachunku za 01.2027: razem CHF 1178.10/mies. (14137.20/rok), eBill; rachunek na Google Drive | rachunek z portalu Agrisano |
+| 2026-12-22 | Agrisano (KVG) | Do rozważenia jesienią 2027: porównanie składek 2028, franczyz i modeli; termin decyzji 2027-11-30. Dodatkowe przypomnienie 2027-10-01 (nowe składki) | prośba Dawida |

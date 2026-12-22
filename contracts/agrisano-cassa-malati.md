@@ -18,3 +18,12 @@
 - Po zawiadomieniu o nowej składce: zmiana z 1-miesięcznym wypowiedzeniem na koniec roku, czyli wypowiedzenie musi dotrzeć do 30.11 (art. 5.3).
 - Wypadki: domyślnie objęte; zawieszenie tylko na pisemny wniosek z dowodem UVG (art. 6.1). Gdy UVG się kończy, wypadki automatycznie wracają do KVG (art. 6.2), ale **trzeba zgłosić to Agrisano w ciągu 1 miesiąca** od pisma pracodawcy, inaczej dopłata składki z odsetkami (art. 6.5–6.6).
 - AGRI-smart: przed każdą wizytą kontakt przez aplikację Medgate (art. 8); wyjątki: nagłe przypadki (zgłosić do 20 dni), kontrola ginekologiczna, ciąża, szczepienia dzieci, kontrola wzroku (art. 9). Druga naruszona reguła = przeniesienie do modelu Basis na 3 lata (art. 12).
+
+## Do rozważenia jesienią 2027 (decyzja na 2028)
+- Termin: wypowiedzenie lub zmiana kasy musi **dotrzeć do Agrisano do 30.11.2027** (po zawiadomieniu o składce 2028, AVB art. 5.3). Przy franczyzie opcjonalnej zmiana kasy tylko na 31.12.
+- Kiedy: nowe składki 2028 publikowane są pod koniec września; polisa z nową składką przychodzi w październiku.
+- Co porównać: składki 2028 dla 4 osób na priminfo.admin.ch (Ticino, region TI-1), modele (AGRI-smart / Telmed / HMO / medico di famiglia), franczyzy.
+- Franczyzy: Dawid i Barbara 2500, dzieci 600. Obniżenie franczyzy na 2028: też do 30.11; podwyższenie: do 31.12.
+- Wypadki: Dawid bez, reszta z. Sprawdzić, czy nadal pasuje (UVG od pracodawcy).
+- Kolejność przy zmianie kasy: najpierw przyjęcie w nowej kasie, potem wypowiedzenie Agrisano listem poleconym.
+- Przypomnienia w kalendarzu: 01.10, 30.10, 16.11, 23.11, 29.11.2027.
