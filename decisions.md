@@ -49,3 +49,4 @@
 | 2026-12-22 | E-winieta (vintrica.com) | Uzupełnione dane: zamówienie 66315686, ważna do 2027-01-31, auto-odnowienie 2027-02-01 przez Twint; termin wyłączenia odnowienia 2027-01-31; przypomnienia w kalendarzu | dane z konta vintrica, na prośbę Dawida |
 | 2026-12-22 | SBB | Uzupełnione dane z SwissPass: Half Fare Dawida CHF 170/rok, auto-odnowienie 2027-07-21, wypowiedzenie do 2027-06-20; Junior Travelcard Lena i Igor po CHF 30, ważne do 2027-10-13, bez auto-odnowienia. Przypomnienia w kalendarzu | dane z konta SBB/SwissPass, na prośbę Dawida |
 | 2026-12-22 | Claude Pro | Dopisane: CHF 17/mies., odnowienie co miesiąc 13., Visa …1954; roczny przegląd 1.12. Karta …1954 wygasa 04/2027: przypomnienie o aktualizacji karty (Claude, Substack, Udemy) | zrzut ekranu od Dawida |
+| 2026-12-22 | SBB Barbara, Wizz Air ×3 (Barbara, Dawid, Lena), Ryanair | Dopisane jako pozycje do uzupełnienia (rodzaj, koszt, odnowienie) | lista od Dawida |
