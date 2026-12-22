@@ -5,6 +5,7 @@ Język: polski. Terminy techniczne po angielsku, z polskim tłumaczeniem obok.
 ## Dane
 - Dane podaje Dawid. **Nie przeszukuj Gmaila** ani innych źródeł bez wyraźnej prośby.
 - Zakres: tylko subskrypcje, umowy i rachunki Dawida (nie domowników), chyba że poprosi inaczej.
+  Wyjątek: umowy, za które płaci Dawid, zostają nawet gdy korzystają z nich domownicy (np. numery Sunrise).
 - Nie zapisuj haseł, pełnych numerów kart i kont ani numerów dokumentów (patrz README).
 - Skany: tylko link do Google Drive.
 
