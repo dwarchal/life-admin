@@ -31,3 +31,4 @@
 | 2026-12-22 | Substack How to AI | Uzupełnione dane z ruben.substack.com/account: USD 200/rok, odnowienie 2027-11-16, Visa …1954; przypomnienia w kalendarzu | dane z konta, na prośbę Dawida |
 | 2026-12-22 | Udemy Personal Plan | Rezygnacja z końcem opłaconego okresu: anulować najpóźniej 2027-12-13 (dostęp zostaje do 2027-12-14) | decyzja Dawida; od 2027 koniec ceny promocyjnej (≈168.64 USD z VAT) |
 | 2026-12-22 | Surfshark | Uzupełnione dane z my.surfshark.com: Starter, CHF 58.08 (2026-03-22, Twint), auto-odnowienie 2028-06-22 za CHF 84.33; anulować najpóźniej 2028-06-21; przypomnienia w kalendarzu | dane z konta, na prośbę Dawida |
+| 2026-12-22 | Wszystkie subskrypcje | Zasada: każdą subskrypcję Dawid przemyśli dopiero, gdy zbliży się termin rezygnacji; do tego czasu status `do przeglądu` (Surfshark zostaje `do przeglądu`) | decyzja Dawida |

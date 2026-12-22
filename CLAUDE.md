@@ -13,6 +13,10 @@ Język: polski. Terminy techniczne po angielsku, z polskim tłumaczeniem obok.
 - Anulowana pozycja przechodzi z `active.md` do `cancelled.md`, z datą anulowania i datą końca dostępu.
 - Commit z krótkim opisem po polsku.
 
+## Decyzje o odnowieniu
+- Domyślnie każda subskrypcja ma status `do przeglądu`. Dawid decyduje, czy odnowić, czy zrezygnować, dopiero gdy zbliża się termin rezygnacji (przy przypomnieniach).
+- Nie zakładaj rezygnacji ani odnowienia bez jego decyzji. Wyjątek: wcześniejsza decyzja zapisana w `decisions.md` (np. Udemy).
+
 ## Przypomnienia (Google Calendar)
 - Dla każdej pozycji z terminem wypowiedzenia: osobne wydarzenia całodniowe w dniach
   T−1 mies., T−14 dni, T−7 dni i T−1 dzień, gdzie T = termin wypowiedzenia.
