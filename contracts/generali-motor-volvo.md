@@ -12,6 +12,9 @@
 | Składka | **CHF 1119.30/rok** (netto 1058.00 + opłaty 61.30), płatna rocznie, termin 1 stycznia; rabat 10% za zakup online |
 | Kontakt | Generali Direct Sales, P.O. Box 1038, 8134 Adliswil 1, tel. +41 58 472 02 82, direct.ch@generali.com |
 | Agent code | 7213 (sprzedaż bezpośrednia) |
+| Nr klienta/sprawy | 52542487 (w temacie e-maila Generali 2026-12-22 13:01) |
+| Attestato di assicurazione | wysłane elektronicznie do Sezione della circolazione TI (2026-12-22). Polisa i rachunek składki przyjdą w styczniu 2027 |
+| **Do zrobienia** | Przerejestrować licencję (licenza di circolazione) na Generali **między 2027-01-01 a 2027-01-15**, inaczej grozi kara. Sezione della circolazione, Servizio immatricolazioni, Ala Munda 51, 6528 Camorino: osobiście, skrzynka na dokumenty („deposita entro 14:30, ricevi per posta il giorno dopo”) albo pocztą. Zrobić kopię licencji przed oddaniem. |
 | Szkody | 0800 82 84 86 (24h), generali.ch/schaden |
 | Warunki | AVB Motor 2026: generali.ch/GPCmotor2026-en |
 | Skan | (link do Google Drive) |
