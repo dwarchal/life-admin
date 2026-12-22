@@ -1,5 +1,7 @@
 # AXA: ubezpieczenie samochodu OPTIMA (Motor vehicle insurance), Volvo XC60 T5 Inscription, TI 121601
 
+**Status: zastąpione przez Generali Minima od 2027-01-01 (zawarte online 2026-12-22, patrz `generali-motor-volvo.md`). Wypowiedzenie AXA na 2026-12-31 do wysłania; musi dotrzeć do 2026-12-31.**
+
 Źródła: polisy z 2018-12-14 i 2022-02-26, warunki ogólne GIC/AVB STRADA 10.2021, faktury 2024 do 2026, list z 2026-11-11.
 
 | Pole | Wartość |
