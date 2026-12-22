@@ -29,3 +29,4 @@
 | 2026-12-22 | AXA samochód | **Wypowiedzenie na 2026-12-31** formularzem AXA (11:11, ID ef67c020-3ee9-4ae1-8b1c-346fba306fc8, wysłał Dawid); PDF potwierdzenia na Google Drive (folder life-admin) | specjalne prawo po podwyżce składki; nowa polisa Generali od 2027-01-01 |
 | 2026-12-22 | Samochód | Dawid poinformował doradcę Generali (Luca Roscini), że zawarł Minima online; oferta 52540868 nieaktualna | sprawa zamknięta po stronie agencji |
 | 2026-12-22 | Substack How to AI | Uzupełnione dane z ruben.substack.com/account: USD 200/rok, odnowienie 2027-11-16, Visa …1954; przypomnienia w kalendarzu | dane z konta, na prośbę Dawida |
+| 2026-12-22 | Udemy Personal Plan | Rezygnacja z końcem opłaconego okresu: anulować najpóźniej 2027-12-13 (dostęp zostaje do 2027-12-14) | decyzja Dawida; od 2027 koniec ceny promocyjnej (≈168.64 USD z VAT) |
