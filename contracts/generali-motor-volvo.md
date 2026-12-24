@@ -33,3 +33,11 @@ Zarysowanie kluczem nie jest w częściowym AC (zamknięta lista wandalizmu), wi
 
 ## Dane we wniosku
 Wyposażenie 6 400, cena katalogowa wg Generali 64 950, ponad 15 000 km/rok, garaż przy domu, użytek prywatny i dojazdy, bez kierowców < 25 lat, poprzednio AXA, bez szkód.
+
+## Oferty agencji Generali Bellinzona (Gabriele Marra, 2026-12-24) — tylko dla porównania, nie zawarte
+Odpowiedź na wcześniejszą prośbę o konsultację. Szkody parkingowe niemożliwe (auto starsze niż 7 lat). Obie: OC bez franczyzy, z ochroną bonusu, zrzeczenie się regresu przy rażącym niedbalstwie, assistance strefa 3, ważne do 2027-03-24.
+| Oferta | Kolizja (franczyza) | Częściowe casco (franczyza) | Składka roczna CHF |
+|---|---|---|---|
+| 52545009 wariant A | 1000 | 200 | 1580.00 |
+| 52545009 wariant B | 500 | 0 | 1721.80 |
+Dla porównania zawarta Minima online: 1119.30.
